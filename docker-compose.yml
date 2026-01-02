@@ -1,0 +1,24 @@
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: homeassistant
+    restart: unless-stopped
+    ports:
+      - "8123:8123"
+    environment:
+      - TZ=Europe/Madrid
+    volumes:
+      - C:/homeassistant/config:/config
+      - ./custom_components:/config/custom_components
+
+  nodered:
+    build: .
+    environment:
+      - TZ=Europe/Madrid
+    container_name: mynodered
+    ports:
+      - "1880:1880"
+    stdin_open: true # docker run -i
+    tty: true # docker run -t
+    volumes:
+      - C:/NodeRED-Project:/data
