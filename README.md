@@ -31,13 +31,13 @@ Para que Node-RED pueda comunicarse contigo por Telegram:
 <p align="center">
   <img src="media/TelegramChat.jpeg" width="400">
   <br>
-  <i>Conversación con BotFather</i>
+  <i>Conversación con el Bot</i>
 </p>
 
 ### 2. Home Assistant
 
 1.  Accede a [http://localhost:8123](http://localhost:8123) y crea tu cuenta de administrador.
-2.  Tus componentes personalizados (en `custom_components`) ya están cargados automáticamente.
+2.  Tus componentes personalizados (en `custom_components`) ya están cargados automáticamente (en este caso incluimos Xiaomi Miot).
 3.  Añade los dispositivos que quieras controlar en Home Assistant desde la sección de **Dispositivos**.
 4.  Este dispositivo se guardará como una entidad con un ID único que se usará en Node-RED para controlarlo.
 5.  **IMPORTANTE: Crear Token para Node-RED**:
@@ -87,15 +87,15 @@ Así debería verse la interacción:
 
 Este proyecto es modular, puedes añadir más dispositivos y automatizaciones siguiendo los mismos pasos y también puedes personalizar el flujo de automatización con nuevos componentes o librerías de Node-RED.
 
+
 ### 🎥 Demostración
 
 <p align="center">
-  <video width="100%" controls>
-    <source src="media/video-demostracion.mp4" type="video/mp4">
-    Tu navegador no soporta la etiqueta de vídeo.
-  </video>
+  <a href="https://youtu.be/I32XmDytglw" target="_blank">
+     <img src="https://img.youtube.com/vi/I32XmDytglw/0.jpg" width="600" alt="Ver Video Demostracion">
+  </a>
   <br>
-  <i>Vídeo de demostración del funcionamiento</i>
+  <i>Haz clic en la imagen para ver el vídeo demostración en YouTube</i>
 </p>
 
 
